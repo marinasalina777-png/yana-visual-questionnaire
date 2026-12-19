@@ -1,0 +1,1047 @@
+{
+  "title": "Визуальный опросник",
+  "subtitle": "На разработку дизайн-проекта интерьера",
+  "architect": "Яна Воронцова",
+  "intro": "Здесь нет правильных и неправильных ответов. Выбирайте свободно то, что вам близко визуально и тактильно.",
+  "closing": "Есть ли что-то ещё важное, о чём хочется дополнительно рассказать?",
+  "sections": [
+    {
+      "id": "s01",
+      "title": "Металл",
+      "comment": true,
+      "items": [
+        {
+          "id": "s01i01",
+          "title": "Сталь — глянец / хром",
+          "image": "assets/cards/01-01.jpg"
+        },
+        {
+          "id": "s01i02",
+          "title": "Латунь — глянец / хром",
+          "image": "assets/cards/01-02.jpg"
+        },
+        {
+          "id": "s01i03",
+          "title": "Золото (шампань) — глянец / хром",
+          "image": "assets/cards/01-03.jpg"
+        },
+        {
+          "id": "s01i04",
+          "title": "Медь — глянец / хром",
+          "image": "assets/cards/01-04.jpg"
+        },
+        {
+          "id": "s01i05",
+          "title": "Бронза — глянец / хром",
+          "image": "assets/cards/01-05.jpg"
+        },
+        {
+          "id": "s01i06",
+          "title": "Цинк — глянец / хром",
+          "image": "assets/cards/01-06.jpg"
+        },
+        {
+          "id": "s01i07",
+          "title": "Чёрный металл — глянец / хром",
+          "image": "assets/cards/01-07.jpg"
+        },
+        {
+          "id": "s01i08",
+          "title": "Белый металл — глянец / хром",
+          "image": "assets/cards/01-08.jpg"
+        },
+        {
+          "id": "s01i09",
+          "title": "Сталь — матовая",
+          "image": "assets/cards/01-09.jpg"
+        },
+        {
+          "id": "s01i10",
+          "title": "Латунь — матовая",
+          "image": "assets/cards/01-10.jpg"
+        },
+        {
+          "id": "s01i11",
+          "title": "Золото (шампань) — матовая",
+          "image": "assets/cards/01-11.jpg"
+        },
+        {
+          "id": "s01i12",
+          "title": "Медь — матовая",
+          "image": "assets/cards/01-12.jpg"
+        },
+        {
+          "id": "s01i13",
+          "title": "Бронза — матовая",
+          "image": "assets/cards/01-13.jpg"
+        },
+        {
+          "id": "s01i14",
+          "title": "Цинк — матовая",
+          "image": "assets/cards/01-14.jpg"
+        },
+        {
+          "id": "s01i15",
+          "title": "Чёрный металл — матовая",
+          "image": "assets/cards/01-15.jpg"
+        },
+        {
+          "id": "s01i16",
+          "title": "Белый металл — матовая",
+          "image": "assets/cards/01-16.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "Породы древесины",
+      "comment": true,
+      "items": [
+        {
+          "id": "s02i01",
+          "title": "Дуб",
+          "image": "assets/cards/02-01.jpg"
+        },
+        {
+          "id": "s02i02",
+          "title": "Ясень",
+          "image": "assets/cards/02-02.jpg"
+        },
+        {
+          "id": "s02i03",
+          "title": "Бук",
+          "image": "assets/cards/02-03.jpg"
+        },
+        {
+          "id": "s02i04",
+          "title": "Клён",
+          "image": "assets/cards/02-04.jpg"
+        },
+        {
+          "id": "s02i05",
+          "title": "Лиственница",
+          "image": "assets/cards/02-05.jpg"
+        },
+        {
+          "id": "s02i06",
+          "title": "Сосна",
+          "image": "assets/cards/02-06.jpg"
+        },
+        {
+          "id": "s02i07",
+          "title": "Тик",
+          "image": "assets/cards/02-07.jpg"
+        },
+        {
+          "id": "s02i08",
+          "title": "Мербау",
+          "image": "assets/cards/02-08.jpg"
+        },
+        {
+          "id": "s02i09",
+          "title": "Палисандр",
+          "image": "assets/cards/02-09.jpg"
+        },
+        {
+          "id": "s02i10",
+          "title": "Махагон",
+          "image": "assets/cards/02-10.jpg"
+        },
+        {
+          "id": "s02i11",
+          "title": "Венге",
+          "image": "assets/cards/02-11.jpg"
+        },
+        {
+          "id": "s02i12",
+          "title": "Зебрано",
+          "image": "assets/cards/02-12.jpg"
+        },
+        {
+          "id": "s02i13",
+          "title": "Орех (грецкий)",
+          "image": "assets/cards/02-13.jpg"
+        },
+        {
+          "id": "s02i14",
+          "title": "Бамбук",
+          "image": "assets/cards/02-14.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "Выделка текстуры дерева",
+      "comment": true,
+      "items": [
+        {
+          "id": "s03i01",
+          "title": "Матовое масло / воск",
+          "image": "assets/cards/03-01.jpg"
+        },
+        {
+          "id": "s03i02",
+          "title": "Глянцевый лак",
+          "image": "assets/cards/03-02.jpg"
+        },
+        {
+          "id": "s03i03",
+          "title": "Брашированное дерево",
+          "image": "assets/cards/03-03.jpg"
+        },
+        {
+          "id": "s03i04",
+          "title": "Состаренное дерево",
+          "image": "assets/cards/03-04.jpg"
+        },
+        {
+          "id": "s03i05",
+          "title": "С патиной",
+          "image": "assets/cards/03-05.jpg"
+        },
+        {
+          "id": "s03i06",
+          "title": "Рифлёные рейки",
+          "image": "assets/cards/03-06.jpg"
+        },
+        {
+          "id": "s03i07",
+          "title": "Тонированное тёмное дерево",
+          "image": "assets/cards/03-07.jpg"
+        },
+        {
+          "id": "s03i08",
+          "title": "Белая эмаль",
+          "image": "assets/cards/03-08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "Вариации интерьерного камня",
+      "comment": true,
+      "items": [
+        {
+          "id": "s04i01",
+          "title": "Мрамор",
+          "image": "assets/cards/04-01.jpg"
+        },
+        {
+          "id": "s04i02",
+          "title": "Гранит",
+          "image": "assets/cards/04-02.jpg"
+        },
+        {
+          "id": "s04i03",
+          "title": "Травертин",
+          "image": "assets/cards/04-03.jpg"
+        },
+        {
+          "id": "s04i04",
+          "title": "Оникс с подсветкой на просвет",
+          "image": "assets/cards/04-04.jpg"
+        },
+        {
+          "id": "s04i05",
+          "title": "Кварцит",
+          "image": "assets/cards/04-05.jpg"
+        },
+        {
+          "id": "s04i06",
+          "title": "Сланец",
+          "image": "assets/cards/04-06.jpg"
+        },
+        {
+          "id": "s04i07",
+          "title": "Известняк",
+          "image": "assets/cards/04-07.jpg"
+        },
+        {
+          "id": "s04i08",
+          "title": "Песчаник",
+          "image": "assets/cards/04-08.jpg"
+        },
+        {
+          "id": "s04i09",
+          "title": "Базальт",
+          "image": "assets/cards/04-09.jpg"
+        },
+        {
+          "id": "s04i10",
+          "title": "Доломит",
+          "image": "assets/cards/04-10.jpg"
+        },
+        {
+          "id": "s04i11",
+          "title": "Габбро змеевик",
+          "image": "assets/cards/04-11.jpg"
+        },
+        {
+          "id": "s04i12",
+          "title": "Брекчия",
+          "image": "assets/cards/04-12.jpg"
+        },
+        {
+          "id": "s04i13",
+          "title": "Туф",
+          "image": "assets/cards/04-13.jpg"
+        },
+        {
+          "id": "s04i14",
+          "title": "Искусственный камень агломерат",
+          "image": "assets/cards/04-14.jpg"
+        },
+        {
+          "id": "s04i15",
+          "title": "Керамогранит",
+          "image": "assets/cards/04-15.jpg"
+        },
+        {
+          "id": "s04i16",
+          "title": "Тераццо",
+          "image": "assets/cards/04-16.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "Вариации плитки",
+      "comment": true,
+      "items": [
+        {
+          "id": "s05i01",
+          "title": "Белая гладкая",
+          "image": "assets/cards/05-01.jpg"
+        },
+        {
+          "id": "s05i02",
+          "title": "Белая ручная (zellige)",
+          "image": "assets/cards/05-02.jpg"
+        },
+        {
+          "id": "s05i03",
+          "title": "Терракота",
+          "image": "assets/cards/05-03.jpg"
+        },
+        {
+          "id": "s05i04",
+          "title": "Метлахская плитка",
+          "image": "assets/cards/05-04.jpg"
+        },
+        {
+          "id": "s05i05",
+          "title": "Цветная глазурь (синяя)",
+          "image": "assets/cards/05-05.jpg"
+        },
+        {
+          "id": "s05i06",
+          "title": "Узорная (пэчворк)",
+          "image": "assets/cards/05-06.jpg"
+        },
+        {
+          "id": "s05i07",
+          "title": "Мозаика (пловцы)",
+          "image": "assets/cards/05-07.jpg"
+        },
+        {
+          "id": "s05i08",
+          "title": "Графит / чёрная",
+          "image": "assets/cards/05-08.jpg"
+        },
+        {
+          "id": "s05i09",
+          "title": "Под камень",
+          "image": "assets/cards/05-09.jpg"
+        },
+        {
+          "id": "s05i10",
+          "title": "Керамогранит под мрамор",
+          "image": "assets/cards/05-10.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "Фактура стен",
+      "comment": true,
+      "items": [
+        {
+          "id": "s06i01",
+          "title": "Краска",
+          "image": "assets/cards/06-01.jpg"
+        },
+        {
+          "id": "s06i02",
+          "title": "Обои (фактура хлопка)",
+          "image": "assets/cards/06-02.jpg"
+        },
+        {
+          "id": "s06i03",
+          "title": "Декоративная штукатурка",
+          "image": "assets/cards/06-03.jpg"
+        },
+        {
+          "id": "s06i04",
+          "title": "Венецианская штукатурка",
+          "image": "assets/cards/06-04.jpg"
+        },
+        {
+          "id": "s06i05",
+          "title": "Фактурная штукатурка",
+          "image": "assets/cards/06-05.jpg"
+        },
+        {
+          "id": "s06i06",
+          "title": "Стеновые панели (гипсовые 3D-панели)",
+          "image": "assets/cards/06-06.jpg"
+        },
+        {
+          "id": "s06i07",
+          "title": "Бамбуковые панели (под шпон дерева)",
+          "image": "assets/cards/06-07.jpg"
+        },
+        {
+          "id": "s06i08",
+          "title": "Микроцемент",
+          "image": "assets/cards/06-08.jpg"
+        },
+        {
+          "id": "s06i09",
+          "title": "Дерево (доска, рейки, шпон)",
+          "image": "assets/cards/06-09.jpg"
+        },
+        {
+          "id": "s06i10",
+          "title": "Мягкие панели (обивка велюр)",
+          "image": "assets/cards/06-10.jpg"
+        },
+        {
+          "id": "s06i11",
+          "title": "Фотообои (фрески)",
+          "image": "assets/cards/06-11.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "Виды паркета",
+      "comment": true,
+      "items": [
+        {
+          "id": "s07i01",
+          "title": "Массивная доска",
+          "image": "assets/cards/07-01.jpg"
+        },
+        {
+          "id": "s07i02",
+          "title": "Паркетная доска",
+          "image": "assets/cards/07-02.jpg"
+        },
+        {
+          "id": "s07i03",
+          "title": "Инженерная доска",
+          "image": "assets/cards/07-03.jpg"
+        },
+        {
+          "id": "s07i04",
+          "title": "Художественный паркет",
+          "image": "assets/cards/07-04.jpg"
+        },
+        {
+          "id": "s07i05",
+          "title": "Щитовой паркет",
+          "image": "assets/cards/07-05.jpg"
+        },
+        {
+          "id": "s07i06",
+          "title": "Наборный паркет",
+          "image": "assets/cards/07-06.jpg"
+        },
+        {
+          "id": "s07i07",
+          "title": "Паркет-ёлочка (английская)",
+          "image": "assets/cards/07-07.jpg"
+        },
+        {
+          "id": "s07i08",
+          "title": "Паркет-ёлочка (французская)",
+          "image": "assets/cards/07-08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "Палитра",
+      "comment": true,
+      "items": [
+        {
+          "id": "s08i01",
+          "title": "Белый лён",
+          "image": "assets/cards/08-01.jpg"
+        },
+        {
+          "id": "s08i02",
+          "title": "Молочный мусс",
+          "image": "assets/cards/08-02.jpg"
+        },
+        {
+          "id": "s08i03",
+          "title": "Слоновая кость",
+          "image": "assets/cards/08-03.jpg"
+        },
+        {
+          "id": "s08i04",
+          "title": "Нежный крем",
+          "image": "assets/cards/08-04.jpg"
+        },
+        {
+          "id": "s08i05",
+          "title": "Тёплый песок",
+          "image": "assets/cards/08-05.jpg"
+        },
+        {
+          "id": "s08i06",
+          "title": "Овсяный тракт",
+          "image": "assets/cards/08-06.jpg"
+        },
+        {
+          "id": "s08i07",
+          "title": "Светлый беж",
+          "image": "assets/cards/08-07.jpg"
+        },
+        {
+          "id": "s08i08",
+          "title": "Натуральный лён",
+          "image": "assets/cards/08-08.jpg"
+        },
+        {
+          "id": "s08i09",
+          "title": "Пудровый нюд",
+          "image": "assets/cards/08-09.jpg"
+        },
+        {
+          "id": "s08i10",
+          "title": "Пыльная роза",
+          "image": "assets/cards/08-10.jpg"
+        },
+        {
+          "id": "s08i11",
+          "title": "Тёплая глина",
+          "image": "assets/cards/08-11.jpg"
+        },
+        {
+          "id": "s08i12",
+          "title": "Терракота мусс",
+          "image": "assets/cards/08-12.jpg"
+        },
+        {
+          "id": "s08i13",
+          "title": "Пряная корица",
+          "image": "assets/cards/08-13.jpg"
+        },
+        {
+          "id": "s08i14",
+          "title": "Тёплый тауп",
+          "image": "assets/cards/08-14.jpg"
+        },
+        {
+          "id": "s08i15",
+          "title": "Мягкое какао",
+          "image": "assets/cards/08-15.jpg"
+        },
+        {
+          "id": "s08i16",
+          "title": "Нежный шалфей",
+          "image": "assets/cards/08-16.jpg"
+        },
+        {
+          "id": "s08i17",
+          "title": "Пепельный эвкалипт",
+          "image": "assets/cards/08-17.jpg"
+        },
+        {
+          "id": "s08i18",
+          "title": "Оливковый туман",
+          "image": "assets/cards/08-18.jpg"
+        },
+        {
+          "id": "s08i19",
+          "title": "Хвойный дым",
+          "image": "assets/cards/08-19.jpg"
+        },
+        {
+          "id": "s08i20",
+          "title": "Морская пена",
+          "image": "assets/cards/08-20.jpg"
+        },
+        {
+          "id": "s08i21",
+          "title": "Пыльный синий",
+          "image": "assets/cards/08-21.jpg"
+        },
+        {
+          "id": "s08i22",
+          "title": "Туманный кварц",
+          "image": "assets/cards/08-22.jpg"
+        },
+        {
+          "id": "s08i23",
+          "title": "Светлый грейдж",
+          "image": "assets/cards/08-23.jpg"
+        },
+        {
+          "id": "s08i24",
+          "title": "Дымчатый серый",
+          "image": "assets/cards/08-24.jpg"
+        },
+        {
+          "id": "s08i25",
+          "title": "Французский серый",
+          "image": "assets/cards/08-25.jpg"
+        },
+        {
+          "id": "s08i26",
+          "title": "Кашемир",
+          "image": "assets/cards/08-26.jpg"
+        },
+        {
+          "id": "s08i27",
+          "title": "Мокрый камень",
+          "image": "assets/cards/08-27.jpg"
+        },
+        {
+          "id": "s08i28",
+          "title": "Тёмный тауп",
+          "image": "assets/cards/08-28.jpg"
+        },
+        {
+          "id": "s08i29",
+          "title": "Горький шоколад",
+          "image": "assets/cards/08-29.jpg"
+        },
+        {
+          "id": "s08i30",
+          "title": "Тёмный графит",
+          "image": "assets/cards/08-30.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "Обивка мягкой мебели и шторы",
+      "comment": true,
+      "items": [
+        {
+          "id": "s09i01",
+          "title": "Шенилл",
+          "image": "assets/cards/09-01.jpg"
+        },
+        {
+          "id": "s09i02",
+          "title": "Велюр",
+          "image": "assets/cards/09-02.jpg"
+        },
+        {
+          "id": "s09i03",
+          "title": "Бархат",
+          "image": "assets/cards/09-03.jpg"
+        },
+        {
+          "id": "s09i04",
+          "title": "Рогожка",
+          "image": "assets/cards/09-04.jpg"
+        },
+        {
+          "id": "s09i05",
+          "title": "Лён",
+          "image": "assets/cards/09-05.jpg"
+        },
+        {
+          "id": "s09i06",
+          "title": "Хлопок",
+          "image": "assets/cards/09-06.jpg"
+        },
+        {
+          "id": "s09i07",
+          "title": "Сатин",
+          "image": "assets/cards/09-07.jpg"
+        },
+        {
+          "id": "s09i08",
+          "title": "Поплин",
+          "image": "assets/cards/09-08.jpg"
+        },
+        {
+          "id": "s09i09",
+          "title": "Атлас",
+          "image": "assets/cards/09-09.jpg"
+        },
+        {
+          "id": "s09i10",
+          "title": "Шёлк натуральный",
+          "image": "assets/cards/09-10.jpg"
+        },
+        {
+          "id": "s09i11",
+          "title": "Оксфорд",
+          "image": "assets/cards/09-11.jpg"
+        },
+        {
+          "id": "s09i12",
+          "title": "Кордура",
+          "image": "assets/cards/09-12.jpg"
+        },
+        {
+          "id": "s09i13",
+          "title": "Войлок",
+          "image": "assets/cards/09-13.jpg"
+        },
+        {
+          "id": "s09i14",
+          "title": "Твид",
+          "image": "assets/cards/09-14.jpg"
+        },
+        {
+          "id": "s09i15",
+          "title": "Габардин",
+          "image": "assets/cards/09-15.jpg"
+        },
+        {
+          "id": "s09i16",
+          "title": "Шерсть мебельная",
+          "image": "assets/cards/09-16.jpg"
+        },
+        {
+          "id": "s09i17",
+          "title": "Букле",
+          "image": "assets/cards/09-17.jpg"
+        },
+        {
+          "id": "s09i18",
+          "title": "Искусственный мех",
+          "image": "assets/cards/09-18.jpg"
+        },
+        {
+          "id": "s09i19",
+          "title": "Кожа",
+          "image": "assets/cards/09-19.jpg"
+        },
+        {
+          "id": "s09i20",
+          "title": "Замша натуральная",
+          "image": "assets/cards/09-20.jpg"
+        },
+        {
+          "id": "s09i21",
+          "title": "Вельвет",
+          "image": "assets/cards/09-21.jpg"
+        },
+        {
+          "id": "s09i22",
+          "title": "Джут",
+          "image": "assets/cards/09-22.jpg"
+        },
+        {
+          "id": "s09i23",
+          "title": "Канвас",
+          "image": "assets/cards/09-23.jpg"
+        },
+        {
+          "id": "s09i24",
+          "title": "Тафта",
+          "image": "assets/cards/09-24.jpg"
+        },
+        {
+          "id": "s09i25",
+          "title": "Гобелен",
+          "image": "assets/cards/09-25.jpg"
+        },
+        {
+          "id": "s09i26",
+          "title": "Жаккард",
+          "image": "assets/cards/09-26.jpg"
+        },
+        {
+          "id": "s09i27",
+          "title": "Парча",
+          "image": "assets/cards/09-27.jpg"
+        },
+        {
+          "id": "s09i28",
+          "title": "Ситец",
+          "image": "assets/cards/09-28.jpg"
+        },
+        {
+          "id": "s09i29",
+          "title": "Скотчгард",
+          "image": "assets/cards/09-29.jpg"
+        },
+        {
+          "id": "s09i30",
+          "title": "Органза",
+          "image": "assets/cards/09-30.jpg"
+        },
+        {
+          "id": "s09i31",
+          "title": "Вуаль",
+          "image": "assets/cards/09-31.jpg"
+        },
+        {
+          "id": "s09i32",
+          "title": "Шифон",
+          "image": "assets/cards/09-32.jpg"
+        },
+        {
+          "id": "s09i33",
+          "title": "Муслин",
+          "image": "assets/cards/09-33.jpg"
+        },
+        {
+          "id": "s09i34",
+          "title": "Батист",
+          "image": "assets/cards/09-34.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Узоры",
+      "comment": true,
+      "items": [
+        {
+          "id": "s10i01",
+          "title": "Однотонное",
+          "image": "assets/cards/10-01.jpg"
+        },
+        {
+          "id": "s10i02",
+          "title": "Омбре",
+          "image": "assets/cards/10-02.jpg"
+        },
+        {
+          "id": "s10i03",
+          "title": "Полоска",
+          "image": "assets/cards/10-03.jpg"
+        },
+        {
+          "id": "s10i04",
+          "title": "Геометрия",
+          "image": "assets/cards/10-04.jpg"
+        },
+        {
+          "id": "s10i05",
+          "title": "Аргайл",
+          "image": "assets/cards/10-05.jpg"
+        },
+        {
+          "id": "s10i06",
+          "title": "Клетка",
+          "image": "assets/cards/10-06.jpg"
+        },
+        {
+          "id": "s10i07",
+          "title": "Растительный орнамент",
+          "image": "assets/cards/10-07.jpg"
+        },
+        {
+          "id": "s10i08",
+          "title": "Восточный / этника",
+          "image": "assets/cards/10-08.jpg"
+        },
+        {
+          "id": "s10i09",
+          "title": "Абстракция",
+          "image": "assets/cards/10-09.jpg"
+        },
+        {
+          "id": "s10i10",
+          "title": "Горох",
+          "image": "assets/cards/10-10.jpg"
+        },
+        {
+          "id": "s10i11",
+          "title": "Пейсли",
+          "image": "assets/cards/10-11.jpg"
+        },
+        {
+          "id": "s10i12",
+          "title": "Анималистичный принт (бемби)",
+          "image": "assets/cards/10-12.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "Диваны",
+      "comment": true,
+      "items": [
+        {
+          "id": "s11i01",
+          "title": "Низкий модульный",
+          "image": "assets/cards/11-01.jpg"
+        },
+        {
+          "id": "s11i02",
+          "title": "Прямой на деревянных ножках",
+          "image": "assets/cards/11-02.jpg"
+        },
+        {
+          "id": "s11i03",
+          "title": "Честерфилд",
+          "image": "assets/cards/11-03.jpg"
+        },
+        {
+          "id": "s11i04",
+          "title": "С деревянным каркасом и подлокотниками",
+          "image": "assets/cards/11-04.jpg"
+        },
+        {
+          "id": "s11i05",
+          "title": "Угловой",
+          "image": "assets/cards/11-05.jpg"
+        },
+        {
+          "id": "s11i06",
+          "title": "Ваби-саби с округлыми формами",
+          "image": "assets/cards/11-06.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Ковры",
+      "comment": true,
+      "items": [
+        {
+          "id": "s12i01",
+          "title": "Однотонный шерстяной",
+          "image": "assets/cards/12-01.jpg"
+        },
+        {
+          "id": "s12i02",
+          "title": "Фактурный",
+          "image": "assets/cards/12-02.jpg"
+        },
+        {
+          "id": "s12i03",
+          "title": "С этническим орнаментом",
+          "image": "assets/cards/12-03.jpg"
+        },
+        {
+          "id": "s12i04",
+          "title": "Геометрия",
+          "image": "assets/cards/12-04.jpg"
+        },
+        {
+          "id": "s12i05",
+          "title": "Пушистый high-pile",
+          "image": "assets/cards/12-05.jpg"
+        },
+        {
+          "id": "s12i06",
+          "title": "Винтажный потёртый",
+          "image": "assets/cards/12-06.jpg"
+        },
+        {
+          "id": "s12i07",
+          "title": "Шелковый персидский",
+          "image": "assets/cards/12-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "title": "Обеденные стулья",
+      "comment": true,
+      "items": [
+        {
+          "id": "s13i01",
+          "title": "Мастерс",
+          "image": "assets/cards/13-01.jpg"
+        },
+        {
+          "id": "s13i02",
+          "title": "Авалон",
+          "image": "assets/cards/13-02.jpg"
+        },
+        {
+          "id": "s13i03",
+          "title": "Орион",
+          "image": "assets/cards/13-03.jpg"
+        },
+        {
+          "id": "s13i04",
+          "title": "Норд",
+          "image": "assets/cards/13-04.jpg"
+        },
+        {
+          "id": "s13i05",
+          "title": "Осло",
+          "image": "assets/cards/13-05.jpg"
+        },
+        {
+          "id": "s13i06",
+          "title": "Марсель",
+          "image": "assets/cards/13-06.jpg"
+        },
+        {
+          "id": "s13i07",
+          "title": "Версаль",
+          "image": "assets/cards/13-07.jpg"
+        },
+        {
+          "id": "s13i08",
+          "title": "Ницца",
+          "image": "assets/cards/13-08.jpg"
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "title": "Основное освещение",
+      "comment": true,
+      "items": [
+        {
+          "id": "s14i01",
+          "title": "Стеклянная современная",
+          "image": "assets/cards/14-01.jpg"
+        },
+        {
+          "id": "s14i02",
+          "title": "Хрустальная классика",
+          "image": "assets/cards/14-02.jpg"
+        },
+        {
+          "id": "s14i03",
+          "title": "Лофт металл",
+          "image": "assets/cards/14-03.jpg"
+        },
+        {
+          "id": "s14i04",
+          "title": "Из ткани",
+          "image": "assets/cards/14-04.jpg"
+        },
+        {
+          "id": "s14i05",
+          "title": "Современное макраме",
+          "image": "assets/cards/14-05.jpg"
+        },
+        {
+          "id": "s14i06",
+          "title": "Рифлёное стекло",
+          "image": "assets/cards/14-06.jpg"
+        },
+        {
+          "id": "s14i07",
+          "title": "Латунная геометрия",
+          "image": "assets/cards/14-07.jpg"
+        },
+        {
+          "id": "s14i08",
+          "title": "Трековый свет",
+          "image": "assets/cards/14-08.jpg"
+        }
+      ]
+    }
+  ]
+}
